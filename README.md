@@ -1,12 +1,12 @@
-# SelfPing text alert
+# SelfPing: SMS alerts for GitHub Actions
 
-Text your own phone from a GitHub Actions workflow. Use it to hear about a failed deploy or a finished long job without watching the run.
+Get an SMS on your own phone when a deployment fails or a long job finishes, without watching the run.
 
 This action only texts the phone number that created the [SelfPing](https://www.selfping.com) API key, so there is no recipient to configure.
 
-## Usage
+## Get an SMS when a deployment fails
 
-Get a text when a job fails:
+Add the last step to the job that deploys:
 
 ```yaml
 jobs:
@@ -23,7 +23,7 @@ jobs:
           message: "Deploy failed on ${{ github.ref_name }}. ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
 ```
 
-Get a text either way:
+## Get an SMS when a job passes or fails
 
 ```yaml
       - name: Text me the result
