@@ -2,7 +2,7 @@
 
 Text your own phone from a GitHub Actions workflow. Use it to hear about a failed deploy or a finished long job without watching the run.
 
-[SelfPing](https://www.selfping.com) sends texts only to the phone number that created the API key, so there is no recipient to configure and a leaked key cannot text anyone else.
+This action only texts the phone number that created the [SelfPing](https://www.selfping.com) API key, so there is no recipient to configure.
 
 ## Usage
 
